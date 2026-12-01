@@ -13,7 +13,7 @@
             <TexPath>res\Sprs\object\object_DAdanyao01</TexPath>
 
             <Desc>
-                服用后立即获得10000000点参悟。
+                服用后立即获得10000000000点参悟（100亿）。
             </Desc>
 
             <Rate>9</Rate>
@@ -34,8 +34,8 @@
 
                 <Elixir>
 
-                    <!-- 增加1000万参悟 -->
-                    <TreeExp>10000000</TreeExp>
+                    <!-- 增加100亿参悟 -->
+                    <TreeExp>10000000000</TreeExp>
 
                 </Elixir>
 

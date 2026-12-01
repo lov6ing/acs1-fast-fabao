@@ -9,7 +9,7 @@
             <DisplayName>天道逆命</DisplayName>
 
             <Desc>
-                百万金丹专用逆天强化，额外增加6000点修炼潜力。
+                百万金丹专用逆天强化。
             </Desc>
 
             <MaxStack>1</MaxStack>
@@ -50,10 +50,7 @@
 
                 <!-- 修炼速度 -->
                 <li Name="DeepPracticeSpeedSpecialCoefficient" AddV="999999"/>
-
-                <!-- 修炼潜力 +6000 -->
-                <li Name="PotentialOfBasepracticeAddValue" AddV="6000"/>
-
+                
 
                 <!-- ==================== 移动/工作 ==================== -->
 

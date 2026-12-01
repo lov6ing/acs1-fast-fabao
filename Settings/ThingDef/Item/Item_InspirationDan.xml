@@ -9,11 +9,10 @@
 
             <ThingName>参悟丹</ThingName>
 
-            <!-- 原生丹药图标 -->
             <TexPath>res\Sprs\object\object_DAdanyao01</TexPath>
 
             <Desc>
-                服用后立即获得10000000000点参悟（100亿）。
+                服用后立即获得10000000点参悟。
             </Desc>
 
             <Rate>9</Rate>
@@ -21,7 +20,6 @@
             <Beauty>5</Beauty>
 
             <ElementKind>None</ElementKind>
-
 
             <Item Lable="Dan">
 
@@ -31,35 +29,23 @@
                     <li>Light1</li>
                 </PhysicalLables>
 
-
                 <Elixir>
-
-                    <!-- 增加100亿参悟 -->
-                    <TreeExp>10000000000</TreeExp>
-
+                    <TreeExp>10000000</TreeExp>
                 </Elixir>
 
-
                 <BeMade>
-
                     <WorkToMake>10</WorkToMake>
-
-                    <!-- 灵仙草 -->
                     <CostItems>
                         <Item name="Item_MagicHerb" count="1"/>
                     </CostItems>
-
                 </BeMade>
 
-
             </Item>
-
 
             <Element>
                 <Kind>None</Kind>
                 <Value>0</Value>
             </Element>
-
 
         </ThingDef>
 

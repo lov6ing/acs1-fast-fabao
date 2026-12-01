@@ -52,7 +52,7 @@
                 <li Name="DeepPracticeSpeedSpecialCoefficient" AddV="999999"/>
 
                 <!-- 修炼潜力 +6000 -->
-                <li Name="PotentialOfBasepracticeAddValue" AddV="6000"/>
+                <li Name="PotentialOfBasepracticeAddValue" BAddV="6000"/>
 
 
                 <!-- ==================== 移动/工作 ==================== -->

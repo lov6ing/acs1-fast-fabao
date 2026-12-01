@@ -144,6 +144,20 @@
                         <Count>1</Count>
                     </Produce>
 
+                    <!-- 潜力丹：永久潜力加值 +40 -->
+                    <Produce>
+                        <ThingDef>Item_ACS1_PotentialDan</ThingDef>
+                        <Display>潜力丹（+40）</Display>
+                        <Count>1</Count>
+                    </Produce>
+
+                    <!-- 聚灵灵木料：灵气加值 600000，范围 6 -->
+                    <Produce>
+                        <ThingDef>Item_ACS1_GatherLing600000</ThingDef>
+                        <Display>聚灵灵木料</Display>
+                        <Count>1</Count>
+                    </Produce>
+
                 </Produces>
 
             </Building>

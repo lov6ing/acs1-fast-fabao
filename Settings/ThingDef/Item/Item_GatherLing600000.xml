@@ -1,0 +1,19 @@
+<ThingDefs>
+    <List>
+        <ThingDef Type="Item" Name="Item_ACS1_GatherLing600000" Parent="Item_LingWoodBlock">
+            <ThingName>聚灵灵木料</ThingName>
+            <TexPath>res\Sprs\object\object_lingWoodBlock</TexPath>
+            <Desc>放置后，在周围6格范围内增加600000点灵气。</Desc>
+            <MaxStack>1</MaxStack>
+            <Ling>
+                <AddionLing>600000</AddionLing>
+                <AddionRadius>6</AddionRadius>
+                <AddionFailing>0.8</AddionFailing>
+                <AddionFailRadius>2</AddionFailRadius>
+                <Attenuation>0.06</Attenuation>
+                <Absorption>0.8</Absorption>
+                <Accommodate>34</Accommodate>
+            </Ling>
+        </ThingDef>
+    </List>
+</ThingDefs>

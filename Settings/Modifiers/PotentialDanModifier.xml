@@ -1,0 +1,15 @@
+<ModifierDefs>
+    <List>
+        <Modifier Name="ACS1_PotentialDanModifier" Type="Normal">
+            <DisplayName>潜力丹</DisplayName>
+            <Desc>永久增加基础潜力加值 40。</Desc>
+            <MaxStack>0</MaxStack>
+            <Duration>-1</Duration>
+            <Display>1</Display>
+            <Sync>1</Sync>
+            <Properties>
+                <li Name="PotentialOfBasepracticeAddValue" BAddV="40"/>
+            </Properties>
+        </Modifier>
+    </List>
+</ModifierDefs>

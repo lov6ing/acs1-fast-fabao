@@ -4,11 +4,9 @@
         <!-- ==================== 卷轴强化 ==================== -->
 
         <Modifier Name="ACS1_SupremeCultivationModifier"
-                  Type="New">
+                  Type="Normal">
 
             <DisplayName>天道逆命</DisplayName>
-
-            <ClassName>Modifier_Zhenwu</ClassName>
 
             <Desc>
                 百万金丹专用逆天强化，额外增加6000点修炼潜力。
